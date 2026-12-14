@@ -209,7 +209,7 @@ Developing a full-stack Learning Management System (LMS) to support learner admi
 
 🏫 **Tech Nexus Academy – Public Website & LMS**
 Website and Learning Management System development and enhancement to support programme management, learner portals, course delivery, assessments, and administrative workflows.
-**Live Website:** https://technexusacademy.co.za/
+**Live Website:** [Visit Tech Nexus Academy](https://technexusacademy.co.za/)
 
 📰 **SABC News – Digital Media & News Platforms**
 
