@@ -209,6 +209,7 @@ Developing a full-stack Learning Management System (LMS) to support learner admi
 
 🏫 **Tech Nexus Academy – Public Website & LMS**
 Website and Learning Management System development and enhancement to support programme management, learner portals, course delivery, assessments, and administrative workflows.
+**Live Website:** [Visit Tech Nexus Academy](https://technexusacademy.co.za/)
 
 📰 **SABC News – Digital Media & News Platforms**
 
@@ -248,7 +249,7 @@ My professional background includes experience across the following areas:
 - Translate business needs into functional and technical specifications.
 - Develop process maps, user stories, acceptance criteria, and requirements documentation.
 - Identify process gaps, dependencies, risks, and opportunities for improvement.
-- Coordinate system enhancements, stakeholder engagement, and change management.
+- Coordinate system enhancements, stakeholder engagement, and change management.  
 
 ### 📊 Data Analysis & Reporting
 - Collect, clean, validate, and analyse datasets.
@@ -284,6 +285,13 @@ My professional background includes experience across the following areas:
 - Provide technical support for hardware, software, printers, and network connectivity.
 - Support cloud administration learning activities.
 - Contribute to community-based digital skills development initiatives.
+
+### 🎓 Academic Facilitation Lead
+- Coordinated academic facilitation and programme delivery.
+- Monitored facilitators and learner performance.
+- Managed KM, PM, WM and assessment reporting.
+- Coordinated POEs, assessments and SETA reports.
+- Supported academic quality assurance and compliance.
 
 ---
 ## 🏅 Certifications & Professional Training
